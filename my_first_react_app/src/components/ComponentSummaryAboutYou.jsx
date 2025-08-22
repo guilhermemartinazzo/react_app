@@ -9,4 +9,12 @@ const ComponentSummaryAboutYou = (props) => {
     </>
   );
 };
+
+ComponentSummaryAboutYou.propTypes = {
+  name: PropTypes.string.isRequired,
+  age: PropTypes.number.isRequired,
+  profession: PropTypes.string.isRequired,
+  teste: PropTypes.string.isRequired
+}
+
 export default ComponentSummaryAboutYou;

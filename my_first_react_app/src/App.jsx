@@ -13,7 +13,7 @@ function App() {
       <MyFirstComponent />
       <MySecondComponent />
       <ComponentSummaryAboutYou name="Guilherme" age={99} profession="Developer" teste="Teeste">
-      <AboutMeList linha1="Linha 1!" linha2="Linha 2!" linha3="Linha 3!" linha4="Linha 4!"/>
+      <AboutMeList/>
       </ComponentSummaryAboutYou>
     </>
   );
